@@ -38,11 +38,12 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://localhost:3000",
-        "https://hirelens-ai-lemon.vercel.app"
-    ],
+   allow_origins=[
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "https://hirelens-ai-lemon.vercel.app",
+    "https://hire-lens-ai-lemon.vercel.app"
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
